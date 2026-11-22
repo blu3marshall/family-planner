@@ -1,0 +1,335 @@
+{
+  "fetched_at": "2026-11-18T06:31:12-07:00",
+  "student": "Rivera, Maya",
+  "grades": {
+    "terms_reported": [
+      "S1",
+      "Y1"
+    ],
+    "courses": [
+      {
+        "course": "Grade 4 Mathematics",
+        "teacher": "Novak, Ellen",
+        "room": "104",
+        "period": "HR(A)",
+        "terms": {
+          "S1": {
+            "grade": "B+",
+            "percent": 87.0,
+            "link": "scores.html?frn=2021&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=2021&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "0"
+      },
+      {
+        "course": "Grade 4 Language Arts",
+        "teacher": "Novak, Ellen",
+        "room": "104",
+        "period": "HR(A)",
+        "terms": {
+          "S1": {
+            "grade": "A-",
+            "percent": 91.0,
+            "link": "scores.html?frn=2022&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=2022&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "0"
+      },
+      {
+        "course": "Grade 4 Science",
+        "teacher": "Adeyemi, Ruth",
+        "room": "LAB2",
+        "period": "3(A)",
+        "terms": {
+          "S1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=2023&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=2023&fg=Y1"
+          }
+        },
+        "absences": "1",
+        "lates": "0"
+      },
+      {
+        "course": "Grade 4 Art",
+        "teacher": "Castillo, Ben",
+        "room": "ART",
+        "period": "5(B)",
+        "terms": {
+          "S1": {
+            "grade": "A",
+            "percent": 95.0,
+            "link": "scores.html?frn=2024&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=2024&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "0"
+      },
+      {
+        "course": "Grade 4 Music",
+        "teacher": "Castillo, Ben",
+        "room": "MUS",
+        "period": "6(B)",
+        "terms": {
+          "S1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=2025&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=2025&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "0"
+      }
+    ],
+    "note": "A term cell links to assignments even when no grade is posted yet; grade=null means nothing posted, not zero."
+  },
+  "assignments": [
+    {
+      "category": "Quiz",
+      "assignment": "Place value quiz",
+      "due_date": "10/08/2026",
+      "raw_score_cell": "9/10",
+      "score": "9/10",
+      "flags": [
+        "collected"
+      ],
+      "score_display": "9/10",
+      "course": "Grade 4 Mathematics",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Writing",
+      "assignment": "My favourite place paragraph",
+      "due_date": "10/15/2026",
+      "raw_score_cell": "A-",
+      "score": "A-",
+      "flags": [
+        "collected"
+      ],
+      "score_display": "A-",
+      "course": "Grade 4 Language Arts",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Project",
+      "assignment": "Autumn leaf collage",
+      "due_date": "10/22/2026",
+      "raw_score_cell": "A",
+      "score": "A",
+      "flags": [
+        "collected"
+      ],
+      "score_display": "A",
+      "course": "Grade 4 Art",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Project",
+      "assignment": "Rocks and minerals poster",
+      "due_date": "10/29/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "score_display": null,
+      "course": "Grade 4 Science",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Homework",
+      "assignment": "Multiplication facts practice",
+      "due_date": "11/05/2026",
+      "raw_score_cell": "18/20",
+      "score": "18/20",
+      "flags": [
+        "collected"
+      ],
+      "score_display": "18/20",
+      "course": "Grade 4 Mathematics",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Reading",
+      "assignment": "Book report: chapter book",
+      "due_date": "11/10/2026",
+      "raw_score_cell": "B+",
+      "score": "B+",
+      "flags": [
+        "collected",
+        "late"
+      ],
+      "score_display": "B+",
+      "course": "Grade 4 Language Arts",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Performance",
+      "assignment": "Recorder song check",
+      "due_date": "11/17/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "score_display": null,
+      "course": "Grade 4 Music",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Homework",
+      "assignment": "Fractions on a number line",
+      "due_date": "11/19/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "score_display": null,
+      "course": "Grade 4 Mathematics",
+      "terms": [
+        "S1"
+      ]
+    }
+  ],
+  "attendance": {
+    "by_class": {
+      "courses": [
+        {
+          "course": "Grade 4 Mathematics",
+          "teacher": "Novak, Ellen",
+          "room": "104",
+          "period": "HR(A)",
+          "absences": "0",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "Grade 4 Language Arts",
+          "teacher": "Novak, Ellen",
+          "room": "104",
+          "period": "HR(A)",
+          "absences": "0",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "Grade 4 Science",
+          "teacher": "Adeyemi, Ruth",
+          "room": "LAB2",
+          "period": "3(A)",
+          "absences": "1",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "Grade 4 Art",
+          "teacher": "Castillo, Ben",
+          "room": "ART",
+          "period": "5(B)",
+          "absences": "0",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "Grade 4 Music",
+          "teacher": "Castillo, Ben",
+          "room": "MUS",
+          "period": "6(B)",
+          "absences": "0",
+          "lates": "0",
+          "marks": {}
+        }
+      ],
+      "totals": {
+        "absences": 1.0,
+        "lates": 0.0
+      },
+      "courses_with_absences_or_lates": [
+        "Grade 4 Science"
+      ],
+      "window": [
+        "Mon, Nov 09, 2026 : A",
+        "Tue, Nov 10, 2026 : B",
+        "Wed, Nov 11, 2026 : A",
+        "Thu, Nov 12, 2026 : B",
+        "Fri, Nov 13, 2026 : A",
+        "Mon, Nov 16, 2026 : B",
+        "Tue, Nov 17, 2026 : A"
+      ],
+      "note": "marks lists only real codes; blank/'.'/'-' days are omitted."
+    },
+    "history": {
+      "dates_covered": [
+        "Tue, Sep 01, 2026 : A",
+        "Fri, Nov 13, 2026 : A"
+      ],
+      "records": [
+        {
+          "course": "Grade 4 Science",
+          "teacher": "Adeyemi, Ruth",
+          "room": "LAB2",
+          "marks": [
+            {
+              "date": "Thu, Oct 01, 2026 : B",
+              "code": "FT",
+              "period": "3(A)"
+            },
+            {
+              "date": "Fri, Nov 06, 2026 : A",
+              "code": "AE",
+              "period": "3(A)"
+            }
+          ],
+          "periods": [
+            "3(A)"
+          ],
+          "mark_count": 2
+        }
+      ],
+      "total_marks": 2,
+      "note": "Only real codes are listed. Per the legend a blank day means present; '.' means scheduled with no code and '-' means not in session, and both are omitted. Codes map via the legend field."
+    },
+    "legend": {
+      "A": "Absent",
+      "L": "Late",
+      "LP": "Late - Parent Called",
+      "IL": "Illness",
+      "AE": "Absent - Excused",
+      "FT": "Field Trip"
+    }
+  },
+  "refreshed_at": "2026-11-18T06:31:40-07:00"
+}

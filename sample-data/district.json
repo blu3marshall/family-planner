@@ -1,0 +1,508 @@
+{
+  "fetched_at": "2026-11-18T06:31:12-07:00",
+  "student": "Rivera, Sam",
+  "grades": {
+    "terms_reported": [
+      "S1",
+      "Y1"
+    ],
+    "courses": [
+      {
+        "course": "Mathematics 7",
+        "teacher": "Okafor, Dana",
+        "room": "B204",
+        "period": "1(A)",
+        "terms": {
+          "S1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0011&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0011&fg=Y1"
+          }
+        },
+        "absences": "1",
+        "lates": "0"
+      },
+      {
+        "course": "English Language Arts 7",
+        "teacher": "Lindqvist, Mark",
+        "room": "B110",
+        "period": "2(A)",
+        "terms": {
+          "S1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0012&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0012&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "1"
+      },
+      {
+        "course": "Science 7",
+        "teacher": "Haddad, Priya",
+        "room": "S015",
+        "period": "3(B)",
+        "terms": {
+          "S1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0013&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0013&fg=Y1"
+          }
+        },
+        "absences": "1",
+        "lates": "0"
+      },
+      {
+        "course": "Social Studies 7",
+        "teacher": "Moreau, Chris",
+        "room": "B118",
+        "period": "4(B)",
+        "terms": {
+          "S1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0014&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0014&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "0"
+      },
+      {
+        "course": "Physical Education 7",
+        "teacher": "Tanaka, Jo",
+        "room": "GYM1",
+        "period": "5(A)",
+        "terms": {
+          "S1": {
+            "grade": "4",
+            "percent": null,
+            "link": "scores.html?frn=0015&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0015&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "0"
+      },
+      {
+        "course": "Band 7",
+        "teacher": "Ferreira, Lu",
+        "room": "M112",
+        "period": "6(B)",
+        "terms": {
+          "S1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0016&fg=S1"
+          },
+          "Y1": {
+            "grade": null,
+            "percent": null,
+            "link": "scores.html?frn=0016&fg=Y1"
+          }
+        },
+        "absences": "0",
+        "lates": "0"
+      }
+    ],
+    "note": "A term cell links to assignments even when no grade is posted yet; grade=null means nothing posted, not zero."
+  },
+  "assignments": [
+    {
+      "category": "Assessment",
+      "assignment": "Integers quiz",
+      "due_date": "10/02/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "collected"
+      ],
+      "standards": [
+        {
+          "code": "NUMBER",
+          "description": "Number - Works with integers and their operations",
+          "score": "3"
+        }
+      ],
+      "score_display": "NUMBER 3",
+      "course": "Mathematics 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Assignment",
+      "assignment": "Personal narrative draft",
+      "due_date": "10/09/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "collected"
+      ],
+      "standards": [
+        {
+          "code": "WRITE",
+          "description": "Writing - Organises ideas for an audience",
+          "score": "3"
+        }
+      ],
+      "score_display": "WRITE 3",
+      "course": "English Language Arts 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Lab",
+      "assignment": "Plant growth lab report",
+      "due_date": "10/16/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "collected",
+        "late"
+      ],
+      "standards": [
+        {
+          "code": "INQUIRY",
+          "description": "Inquiry - Plans and carries out an investigation",
+          "score": "3"
+        }
+      ],
+      "score_display": "INQUIRY 3",
+      "course": "Science 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Assignment",
+      "assignment": "Ratio and rate worksheet",
+      "due_date": "10/23/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "collected"
+      ],
+      "standards": [
+        {
+          "code": "NUMBER",
+          "description": "Number - Works with integers and their operations",
+          "score": "4"
+        },
+        {
+          "code": "PROBLEM",
+          "description": "Problem solving - Explains a strategy",
+          "score": "3"
+        }
+      ],
+      "score_display": "NUMBER 4, PROBLEM 3",
+      "course": "Mathematics 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Skill",
+      "assignment": "Volleyball serving",
+      "due_date": "10/27/2026",
+      "raw_score_cell": "4",
+      "score": "4",
+      "flags": [
+        "collected"
+      ],
+      "score_display": "4",
+      "course": "Physical Education 7",
+      "terms": [
+        "S1"
+      ]
+    },
+    {
+      "category": "Project",
+      "assignment": "Early settlements map",
+      "due_date": "10/30/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "collected"
+      ],
+      "standards": [
+        {
+          "code": "GEO",
+          "description": "Geography - Uses maps to explain change",
+          "score": "3"
+        }
+      ],
+      "score_display": "GEO 3",
+      "course": "Social Studies 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Assessment",
+      "assignment": "Heat and temperature test",
+      "due_date": "11/06/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "collected"
+      ],
+      "standards": [
+        {
+          "code": "KNOW",
+          "description": "Knowledge - Explains heat transfer",
+          "score": "4"
+        }
+      ],
+      "score_display": "KNOW 4",
+      "course": "Science 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Performance",
+      "assignment": "Scale playing test",
+      "due_date": "11/12/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "missing"
+      ],
+      "standards": [
+        {
+          "code": "PERFORM",
+          "description": "Performance - Plays with accurate pitch",
+          "score": null
+        }
+      ],
+      "score_display": null,
+      "course": "Band 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Assignment",
+      "assignment": "Linear patterns problem set",
+      "due_date": "11/13/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "flags": [
+        "missing"
+      ],
+      "standards": [
+        {
+          "code": "PATTERNS",
+          "description": "Patterns - Describes linear relations",
+          "score": null
+        }
+      ],
+      "score_display": null,
+      "course": "Mathematics 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    },
+    {
+      "category": "Project",
+      "assignment": "Novel study response",
+      "due_date": "11/20/2026",
+      "raw_score_cell": "--",
+      "score": null,
+      "standards": [
+        {
+          "code": "READ",
+          "description": "Reading - Interprets a text",
+          "score": ""
+        }
+      ],
+      "score_display": null,
+      "course": "English Language Arts 7",
+      "terms": [
+        "S1",
+        "Y1"
+      ]
+    }
+  ],
+  "attendance": {
+    "by_class": {
+      "courses": [
+        {
+          "course": "Mathematics 7",
+          "teacher": "Okafor, Dana",
+          "room": "B204",
+          "period": "1(A)",
+          "absences": "1",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "English Language Arts 7",
+          "teacher": "Lindqvist, Mark",
+          "room": "B110",
+          "period": "2(A)",
+          "absences": "0",
+          "lates": "1",
+          "marks": {
+            "Mon, Nov 09, 2026 : A": "LP"
+          }
+        },
+        {
+          "course": "Science 7",
+          "teacher": "Haddad, Priya",
+          "room": "S015",
+          "period": "3(B)",
+          "absences": "1",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "Social Studies 7",
+          "teacher": "Moreau, Chris",
+          "room": "B118",
+          "period": "4(B)",
+          "absences": "0",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "Physical Education 7",
+          "teacher": "Tanaka, Jo",
+          "room": "GYM1",
+          "period": "5(A)",
+          "absences": "0",
+          "lates": "0",
+          "marks": {}
+        },
+        {
+          "course": "Band 7",
+          "teacher": "Ferreira, Lu",
+          "room": "M112",
+          "period": "6(B)",
+          "absences": "0",
+          "lates": "0",
+          "marks": {}
+        }
+      ],
+      "totals": {
+        "absences": 2.0,
+        "lates": 1.0
+      },
+      "courses_with_absences_or_lates": [
+        "Mathematics 7",
+        "English Language Arts 7",
+        "Science 7"
+      ],
+      "window": [
+        "Mon, Nov 09, 2026 : A",
+        "Tue, Nov 10, 2026 : B",
+        "Wed, Nov 11, 2026 : A",
+        "Thu, Nov 12, 2026 : B",
+        "Fri, Nov 13, 2026 : A",
+        "Mon, Nov 16, 2026 : B",
+        "Tue, Nov 17, 2026 : A"
+      ],
+      "note": "marks lists only real codes; blank/'.'/'-' days are omitted."
+    },
+    "history": {
+      "dates_covered": [
+        "Tue, Sep 01, 2026 : A",
+        "Fri, Nov 13, 2026 : A"
+      ],
+      "records": [
+        {
+          "course": "Mathematics 7",
+          "teacher": "Okafor, Dana",
+          "room": "B204",
+          "marks": [
+            {
+              "date": "Tue, Oct 20, 2026 : A",
+              "code": "IL",
+              "period": "1(A)"
+            }
+          ],
+          "periods": [
+            "1(A)"
+          ],
+          "mark_count": 1
+        },
+        {
+          "course": "English Language Arts 7",
+          "teacher": "Lindqvist, Mark",
+          "room": "B110",
+          "marks": [
+            {
+              "date": "Mon, Nov 09, 2026 : A",
+              "code": "LP",
+              "period": "2(A)"
+            }
+          ],
+          "periods": [
+            "2(A)"
+          ],
+          "mark_count": 1
+        },
+        {
+          "course": "Science 7",
+          "teacher": "Haddad, Priya",
+          "room": "S015",
+          "marks": [
+            {
+              "date": "Tue, Oct 20, 2026 : A",
+              "code": "IL",
+              "period": "3(B)"
+            }
+          ],
+          "periods": [
+            "3(B)"
+          ],
+          "mark_count": 1
+        }
+      ],
+      "total_marks": 3,
+      "note": "Only real codes are listed. Per the legend a blank day means present; '.' means scheduled with no code and '-' means not in session, and both are omitted. Codes map via the legend field."
+    },
+    "legend": {
+      "A": "Absent",
+      "L": "Late",
+      "LP": "Late - Parent Called",
+      "IL": "Illness",
+      "AE": "Absent - Excused",
+      "FT": "Field Trip"
+    }
+  },
+  "refreshed_at": "2026-11-18T06:31:40-07:00"
+}

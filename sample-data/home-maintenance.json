@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "name": "Fridge water filter",
+      "last_done": "2026-06-10",
+      "interval_months": 6,
+      "location": "Kitchen fridge"
+    },
+    {
+      "name": "Furnace filter",
+      "last_done": "2026-09-01",
+      "interval_months": 3,
+      "location": "Basement utility room"
+    },
+    {
+      "name": "Smoke alarm batteries",
+      "last_done": "2026-03-08",
+      "interval_months": 12,
+      "location": "Every floor"
+    },
+    {
+      "name": "Dryer vent clean",
+      "last_done": "2026-02-20",
+      "interval_months": 12,
+      "location": "Laundry room"
+    }
+  ]
+}

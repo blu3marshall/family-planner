@@ -1,0 +1,129 @@
+{
+  "_comment": "Fake events for demo mode. day_offset is days from today; start_time is local to the configured timezone. The Work and Personal items show the privacy filter: kids never see them.",
+  "events": [
+    {
+      "calendar": "Family",
+      "day_offset": 0,
+      "start_time": "07:40",
+      "minutes": 20,
+      "title": "Bus pickup",
+      "location": "Corner of Maple and 3rd"
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 0,
+      "start_time": "16:30",
+      "minutes": 90,
+      "title": "Sam soccer practice",
+      "location": "Northbridge Park field 2"
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 0,
+      "start_time": "18:00",
+      "minutes": 60,
+      "title": "Maya swimming lesson",
+      "location": "Community pool"
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 1,
+      "start_time": "07:40",
+      "minutes": 20,
+      "title": "Bus pickup",
+      "location": "Corner of Maple and 3rd"
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 1,
+      "start_time": "12:00",
+      "minutes": 45,
+      "title": "Sam band practice",
+      "location": ""
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 2,
+      "start_time": "15:30",
+      "minutes": 60,
+      "title": "Maya art club",
+      "location": "Northbridge Academy room 104"
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 3,
+      "all_day": true,
+      "title": "No school: professional development day"
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 5,
+      "start_time": "10:00",
+      "minutes": 120,
+      "title": "Family hike",
+      "location": "Riverside trail"
+    },
+    {
+      "calendar": "Family",
+      "day_offset": 8,
+      "start_time": "18:30",
+      "minutes": 90,
+      "title": "Winter band concert (Sam)",
+      "location": "Northbridge School District auditorium"
+    },
+    {
+      "calendar": "Holidays",
+      "day_offset": 9,
+      "all_day": true,
+      "title": "Public holiday"
+    },
+    {
+      "calendar": "Personal",
+      "day_offset": 1,
+      "start_time": "09:15",
+      "minutes": 30,
+      "title": "Dentist appointment (parent)",
+      "location": "Downtown clinic"
+    },
+    {
+      "calendar": "Personal",
+      "day_offset": 4,
+      "start_time": "10:00",
+      "minutes": 30,
+      "title": "Maya dentist check-up",
+      "location": "Downtown clinic"
+    },
+    {
+      "calendar": "Work",
+      "day_offset": 0,
+      "start_time": "09:00",
+      "minutes": 60,
+      "title": "Team planning meeting",
+      "location": "Video call"
+    },
+    {
+      "calendar": "Work",
+      "day_offset": 2,
+      "start_time": "13:00",
+      "minutes": 30,
+      "title": "Prescription refill reminder",
+      "location": ""
+    },
+    {
+      "calendar": "Work",
+      "day_offset": 0,
+      "start_time": "16:30",
+      "minutes": 90,
+      "title": "Sam soccer practice",
+      "location": "Northbridge Park field 2"
+    },
+    {
+      "calendar": "Work",
+      "day_offset": 6,
+      "start_time": "08:00",
+      "minutes": 30,
+      "title": "School photo day",
+      "location": ""
+    }
+  ]
+}

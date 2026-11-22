@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-11-17T19:02:10-07:00",
+  "per_child": {
+    "Sam": [
+      {
+        "date": "2026-11-16",
+        "source": "Northbridge School District, Grade 7 team",
+        "headline": "Science fair sign-up opens",
+        "plain_summary": "Grade 7 students can sign up for the school science fair until December 4. Projects can be done alone or with one partner.",
+        "action_needed": "Pick a topic and tell Ms. Haddad by December 4."
+      },
+      {
+        "date": "2026-11-13",
+        "source": "Band 7",
+        "headline": "Winter concert rehearsal schedule",
+        "plain_summary": "Extra band rehearsals run Tuesday and Thursday at lunch for the next three weeks.",
+        "action_needed": null
+      }
+    ],
+    "Maya": [
+      {
+        "date": "2026-11-17",
+        "source": "Northbridge Academy, Grade 4 class",
+        "headline": "Library day moves to Friday",
+        "plain_summary": "Library books are now due back every Friday instead of Wednesday.",
+        "action_needed": "Bring library books on Friday."
+      },
+      {
+        "date": "2026-11-12",
+        "source": "Northbridge Academy",
+        "headline": "Pajama reading afternoon",
+        "plain_summary": "The class will read together in pajamas next Thursday afternoon. Bringing a favourite book is welcome.",
+        "action_needed": null
+      }
+    ]
+  },
+  "parents_only": [
+    {
+      "date": "2026-11-15",
+      "source": "Northbridge School District",
+      "headline": "Field trip fee due",
+      "action_needed": "Pay the science centre trip fee in the parent portal by November 27."
+    },
+    {
+      "date": "2026-11-14",
+      "source": "Northbridge Academy",
+      "headline": "Parent-teacher interview booking",
+      "action_needed": "Book a 10 minute slot for the week of December 7."
+    }
+  ]
+}

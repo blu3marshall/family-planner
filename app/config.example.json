@@ -1,0 +1,85 @@
+{
+  "_comment": "Copy to config.json and edit. config.json is gitignored. Every value here is a placeholder.",
+  "demo": false,
+  "family_name": "Rivera",
+  "bind": "127.0.0.1",
+  "port": 7100,
+  "tls": {
+    "_comment": "Optional. Paths to a cert and key turn on https. Leave empty for plain http.",
+    "cert": "",
+    "key": ""
+  },
+  "timezone": "America/Denver",
+  "locale": "en-US",
+  "data_dir": "data",
+  "horizon_days": 14,
+  "calendar_cache_seconds": 300,
+  "google_token_dir": "~/.config/home-app/google",
+  "google_tokens": {
+    "personal": "token.json",
+    "work": "token-work.json"
+  },
+  "calendars": [
+    {
+      "account": "personal",
+      "id": "family-calendar-id@example.com",
+      "label": "Family",
+      "always_include": true
+    },
+    {
+      "account": "personal",
+      "id": "holidays-calendar-id@example.com",
+      "label": "Holidays",
+      "always_include": true
+    },
+    {
+      "account": "personal",
+      "id": "parent-personal-calendar-id@example.com",
+      "label": "Personal",
+      "always_include": false
+    },
+    {
+      "account": "work",
+      "id": "parent-work-calendar-id@example.com",
+      "label": "Work",
+      "always_include": false
+    }
+  ],
+  "children": {
+    "Sam": "(?i)\\bsam\\b|\\bsoccer\\b|\\bband practice\\b",
+    "Maya": "(?i)\\bmaya\\b|\\bswim(ming)?\\b|\\bart club\\b"
+  },
+  "family_patterns": [
+    "(?i)\\bbus (drop-?off|pickup)\\b",
+    "(?i)\\bschool\\b",
+    "(?i)\\bfamily\\b",
+    "(?i)water filter|furnace filter|smoke alarm"
+  ],
+  "schools": {
+    "district": {
+      "label": "Northbridge School District",
+      "student_label": "Sam",
+      "image": "powerschool-scraper:latest",
+      "credentials": "~/.config/home-app/district-credentials.json",
+      "env": {
+        "POWERSCHOOL_BASE_URL": "https://district.powerschool.example"
+      },
+      "stale_after_hours": 12,
+      "min_refresh_interval_seconds": 900
+    },
+    "academy": {
+      "label": "Northbridge Academy",
+      "student_label": "Maya",
+      "image": "powerschool-scraper:latest",
+      "credentials": "~/.config/home-app/academy-credentials.json",
+      "env": {
+        "POWERSCHOOL_BASE_URL": "https://academy.powerschool.example"
+      },
+      "stale_after_hours": 12,
+      "min_refresh_interval_seconds": 900
+    }
+  },
+  "school_digest": {
+    "stale_after_hours": 36
+  }
+}

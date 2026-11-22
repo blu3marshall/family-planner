@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Family Daily</title>
+<meta name="theme-color" content="#fff8ec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to today</a>
+
+<header class="masthead">
+  <div class="masthead__row">
+    <p class="demo-pill hidden" id="demo-pill">Demo mode: sample data</p>
+    <div class="masthead__top">
+      <p class="dateline" id="dateline">-</p>
+      <p class="edition">Home Edition <span aria-hidden="true">·</span> No. <span id="issue">1</span></p>
+    </div>
+  </div>
+
+  <h1 class="masthead__title">
+    <span class="masthead__the">The</span>
+    <span class="masthead__name" id="family-name">Family</span>
+    <span class="masthead__daily">Daily</span>
+  </h1>
+
+  <div class="masthead__bar">
+    <p class="motto">Assembled at home</p>
+    <nav class="readers" aria-label="Choose reader">
+      <span class="readers__label">Read as</span>
+      <div class="readers__set" id="profiles" role="group"></div>
+    </nav>
+  </div>
+</header>
+
+<nav class="sections" id="tabs" aria-label="Sections"></nav>
+
+<main id="main">
+  <section id="tab-today" class="sheet" aria-label="Today">
+    <div class="lead" id="today-lead"></div>
+  </section>
+
+  <section id="tab-calendar" class="sheet hidden" aria-label="Calendar">
+    <div class="kicker-row">
+      <h2 class="kicker">The Fortnight</h2>
+      <p class="standfirst" id="cal-meta"></p>
+    </div>
+    <div class="columns" id="calendar-list"></div>
+  </section>
+
+  <section id="tab-school" class="sheet hidden" aria-label="School updates">
+    <div class="kicker-row">
+      <h2 class="kicker">From the Schools</h2>
+      <p class="standfirst" id="school-meta"></p>
+    </div>
+    <div class="columns" id="school-list"></div>
+  </section>
+
+  <section id="tab-grades" class="sheet hidden" aria-label="Grades and attendance">
+    <div class="kicker-row">
+      <h2 class="kicker">The Record</h2>
+      <p class="standfirst" id="grades-meta"></p>
+      <button id="grades-refresh" class="stamp-btn">Re-run the wire</button>
+    </div>
+    <div id="grades-body"></div>
+  </section>
+
+  <section id="tab-home" class="sheet hidden" aria-label="Home maintenance">
+    <div class="kicker-row">
+      <h2 class="kicker">Household Notices</h2>
+      <p class="standfirst" id="home-meta"></p>
+    </div>
+    <div id="home-list"></div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>Made at home, for this house. Lives on the home network only.</p>
+</footer>
+
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

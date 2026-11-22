@@ -1,0 +1,4 @@
+flask>=3.0
+# Only needed outside demo mode, for live Google Calendar reads:
+google-api-python-client>=2.100
+google-auth>=2.23

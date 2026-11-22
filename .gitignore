@@ -1,0 +1,51 @@
+# Live configuration and credentials: only *.example files belong in the repository
+app/config.json
+credentials.json
+*-credentials.json
+creds.json
+*.pem
+*.key
+.env
+.env.*
+!*.example
+
+# Runtime data the app and the scraper write
+app/data/
+data/
+var/
+out/
+frames/
+*.log
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.zip
+*.bundle
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Build and test output
+build/
+dist/
+.coverage
+htmlcov/
+node_modules/
+
+# Notes that describe a real environment
+WORKLOG.md
+HANDOFF.md
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+._*
+Icon
